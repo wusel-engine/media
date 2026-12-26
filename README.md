@@ -1,8 +1,9 @@
 # Media
 
 Pictures for the project's README and wiki. They show the original games'
-art, loaded from a player's own copies of the games; `hd.jpg` shows the HD
-graphics made by [Settlers United](https://settlers-united.com/en/).
+art, loaded from a player's own copies of the games; `hd.jpg` and
+`settlers-4-hd-patch-close-up.jpg` show the [HD graphics](https://settlers4-hd.com/)
+made by WizzardMaker.
 
 `brand/` is the project's own: banner, icon, download buttons and emblems of the
 README, and the pictures Warpzone and Steam show (`card`, `capsule`, `wide`,
